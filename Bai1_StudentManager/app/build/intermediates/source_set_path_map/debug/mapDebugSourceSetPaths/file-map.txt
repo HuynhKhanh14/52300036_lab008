@@ -1,0 +1,39 @@
+com.example.studentmanager.app-recyclerview-1.3.2-0 C:\Users\win\.gradle\caches\transforms-4\047fa88cbbca8b4f57a8d5dfbfeaa3d5\transformed\recyclerview-1.3.2\res
+com.example.studentmanager.app-lifecycle-livedata-core-2.6.1-1 C:\Users\win\.gradle\caches\transforms-4\09eaac1feabffa6cc04a1d25b237695f\transformed\lifecycle-livedata-core-2.6.1\res
+com.example.studentmanager.app-coordinatorlayout-1.1.0-2 C:\Users\win\.gradle\caches\transforms-4\0ad01e3aece081590fed9e8f52aff697\transformed\coordinatorlayout-1.1.0\res
+com.example.studentmanager.app-jetified-lifecycle-viewmodel-savedstate-2.6.1-3 C:\Users\win\.gradle\caches\transforms-4\0f6ce979e1df04cb51e2152fe4207ae1\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.1\res
+com.example.studentmanager.app-drawerlayout-1.1.1-4 C:\Users\win\.gradle\caches\transforms-4\14b967742c931c301e0efbad30577eac\transformed\drawerlayout-1.1.1\res
+com.example.studentmanager.app-lifecycle-viewmodel-2.6.1-5 C:\Users\win\.gradle\caches\transforms-4\1c66012615438adeba21d8f23175d12d\transformed\lifecycle-viewmodel-2.6.1\res
+com.example.studentmanager.app-jetified-profileinstaller-1.3.0-6 C:\Users\win\.gradle\caches\transforms-4\28a8d0b0a41450d84970952d8b60143a\transformed\jetified-profileinstaller-1.3.0\res
+com.example.studentmanager.app-jetified-emoji2-views-helper-1.2.0-7 C:\Users\win\.gradle\caches\transforms-4\33d9f36634d1e3b26c74bffcc6ef5fd0\transformed\jetified-emoji2-views-helper-1.2.0\res
+com.example.studentmanager.app-jetified-core-ktx-1.12.0-8 C:\Users\win\.gradle\caches\transforms-4\525f3c2a8ef8d0b79ea620871072803d\transformed\jetified-core-ktx-1.12.0\res
+com.example.studentmanager.app-core-runtime-2.2.0-9 C:\Users\win\.gradle\caches\transforms-4\649a44565f84119ea1b85840e636f3f2\transformed\core-runtime-2.2.0\res
+com.example.studentmanager.app-jetified-emoji2-1.2.0-10 C:\Users\win\.gradle\caches\transforms-4\6982ee9552df0b51128b40045da7ac72\transformed\jetified-emoji2-1.2.0\res
+com.example.studentmanager.app-sqlite-framework-2.4.0-11 C:\Users\win\.gradle\caches\transforms-4\761654639d066efed208f8a67d775168\transformed\sqlite-framework-2.4.0\res
+com.example.studentmanager.app-fragment-1.3.6-12 C:\Users\win\.gradle\caches\transforms-4\7631afea239cbc6916d85c277fdf3618\transformed\fragment-1.3.6\res
+com.example.studentmanager.app-cardview-1.0.0-13 C:\Users\win\.gradle\caches\transforms-4\795cc137040b6be97cc8f6f081df6b7c\transformed\cardview-1.0.0\res
+com.example.studentmanager.app-swiperefreshlayout-1.1.0-14 C:\Users\win\.gradle\caches\transforms-4\7edcd1fc0c40a14b0a6b160c853b9fa6\transformed\swiperefreshlayout-1.1.0\res
+com.example.studentmanager.app-jetified-appcompat-resources-1.6.1-15 C:\Users\win\.gradle\caches\transforms-4\85536354d988f0c364c7a54f0fc5f9b0\transformed\jetified-appcompat-resources-1.6.1\res
+com.example.studentmanager.app-lifecycle-runtime-2.6.1-16 C:\Users\win\.gradle\caches\transforms-4\87d606effbb87403564eb158a273fe3f\transformed\lifecycle-runtime-2.6.1\res
+com.example.studentmanager.app-jetified-lifecycle-process-2.6.1-17 C:\Users\win\.gradle\caches\transforms-4\892092e391c3659c812ba3851aa39bc4\transformed\jetified-lifecycle-process-2.6.1\res
+com.example.studentmanager.app-constraintlayout-2.1.4-18 C:\Users\win\.gradle\caches\transforms-4\9d68bfa23ed7a13a9231c769f7dd68c5\transformed\constraintlayout-2.1.4\res
+com.example.studentmanager.app-appcompat-1.6.1-19 C:\Users\win\.gradle\caches\transforms-4\a637f3543abeb697cfdfa5d7129dcb6c\transformed\appcompat-1.6.1\res
+com.example.studentmanager.app-core-1.12.0-20 C:\Users\win\.gradle\caches\transforms-4\a781c2ef8a852ec7dbcef3883dcb1cee\transformed\core-1.12.0\res
+com.example.studentmanager.app-material-1.11.0-21 C:\Users\win\.gradle\caches\transforms-4\ad087d089d64718d261ce2280a247900\transformed\material-1.11.0\res
+com.example.studentmanager.app-jetified-startup-runtime-1.1.1-22 C:\Users\win\.gradle\caches\transforms-4\b4ed797537276fc33c2ae41e1a717bd4\transformed\jetified-startup-runtime-1.1.1\res
+com.example.studentmanager.app-lifecycle-livedata-2.6.1-23 C:\Users\win\.gradle\caches\transforms-4\bdad89b79ab50c130671774ae30b5195\transformed\lifecycle-livedata-2.6.1\res
+com.example.studentmanager.app-jetified-savedstate-1.2.1-24 C:\Users\win\.gradle\caches\transforms-4\c03bad3e89f8a85c19debc7fd9472c5c\transformed\jetified-savedstate-1.2.1\res
+com.example.studentmanager.app-jetified-activity-1.8.0-25 C:\Users\win\.gradle\caches\transforms-4\c1479efbc115ea20b03ecd2be726c675\transformed\jetified-activity-1.8.0\res
+com.example.studentmanager.app-jetified-viewpager2-1.1.0-beta02-26 C:\Users\win\.gradle\caches\transforms-4\da1b26abdf2e0941e2d7f2111b4210cd\transformed\jetified-viewpager2-1.1.0-beta02\res
+com.example.studentmanager.app-jetified-annotation-experimental-1.3.0-27 C:\Users\win\.gradle\caches\transforms-4\ec36f14e6f2b83ac89f99f37cfe42867\transformed\jetified-annotation-experimental-1.3.0\res
+com.example.studentmanager.app-room-runtime-2.6.1-28 C:\Users\win\.gradle\caches\transforms-4\ec59ff9200ae523d71ef826dc9fbd3cb\transformed\room-runtime-2.6.1\res
+com.example.studentmanager.app-jetified-customview-poolingcontainer-1.0.0-29 C:\Users\win\.gradle\caches\transforms-4\f29fa6ee0ec6bae4734fb20b136aa86b\transformed\jetified-customview-poolingcontainer-1.0.0\res
+com.example.studentmanager.app-transition-1.2.0-30 C:\Users\win\.gradle\caches\transforms-4\f64f10d494da06339c09fb03d888c2ae\transformed\transition-1.2.0\res
+com.example.studentmanager.app-sqlite-2.4.0-31 C:\Users\win\.gradle\caches\transforms-4\f8b3825d0e600f8a971f18309077bf6b\transformed\sqlite-2.4.0\res
+com.example.studentmanager.app-pngs-32 C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai1_StudentManager\app\build\generated\res\pngs\debug
+com.example.studentmanager.app-resValues-33 C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai1_StudentManager\app\build\generated\res\resValues\debug
+com.example.studentmanager.app-packageDebugResources-34 C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai1_StudentManager\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.studentmanager.app-packageDebugResources-35 C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai1_StudentManager\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.studentmanager.app-debug-36 C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai1_StudentManager\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.studentmanager.app-debug-37 C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai1_StudentManager\app\src\debug\res
+com.example.studentmanager.app-main-38 C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai1_StudentManager\app\src\main\res

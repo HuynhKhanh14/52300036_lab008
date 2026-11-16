@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.example.studentmanager.app-debug-36:/drawable_ic_launcher.xml.flat",
+        "source": "com.example.studentmanager.app-main-38:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.studentmanager.app-debug-36:/layout_activity_student_detail.xml.flat",
+        "source": "com.example.studentmanager.app-main-38:/layout/activity_student_detail.xml"
+    },
+    {
+        "merged": "com.example.studentmanager.app-debug-36:/layout_item_student.xml.flat",
+        "source": "com.example.studentmanager.app-main-38:/layout/item_student.xml"
+    },
+    {
+        "merged": "com.example.studentmanager.app-debug-36:/menu_main_menu.xml.flat",
+        "source": "com.example.studentmanager.app-main-38:/menu/main_menu.xml"
+    },
+    {
+        "merged": "com.example.studentmanager.app-debug-36:/layout_activity_main.xml.flat",
+        "source": "com.example.studentmanager.app-main-38:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.studentmanager.app-debug-36:/drawable_bg_circle_avatar.xml.flat",
+        "source": "com.example.studentmanager.app-main-38:/drawable/bg_circle_avatar.xml"
+    },
+    {
+        "merged": "com.example.studentmanager.app-debug-36:/drawable_ic_add.xml.flat",
+        "source": "com.example.studentmanager.app-main-38:/drawable/ic_add.xml"
+    }
+]

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Khai báo Custom Permission để bảo mật Broadcast (Yêu cầu nâng cao) -->
+    <permission
+        android:name="com.example.broadcast.PERMISSION_PRIVATE_BROADCAST"
+        android:protectionLevel="normal" />
+
+    <uses-permission android:name="com.example.broadcast.PERMISSION_PRIVATE_BROADCAST" />
+
+    <!-- Bắt buộc trên Android 11+ (API 30+) để Sender nhìn thấy app Receiver -->
+    <queries>
+        <package android:name="com.example.receiver" />
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="Sender App"
+        android:roundIcon="@drawable/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.Light.DarkActionBar">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+
+</manifest>

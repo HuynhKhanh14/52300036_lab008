@@ -1,0 +1,36 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color teal_200
+color teal_500
+color teal_700
+color teal_900
+color white
+drawable bg_circle_avatar
+drawable ic_add
+drawable ic_launcher
+id action_add
+id btnSave
+id etEmail
+id etName
+id etPhone
+id progressBar
+id recyclerView
+id swipeRefreshLayout
+id tilEmail
+id tilName
+id tilPhone
+id toolbar
+id tvAvatarId
+id tvEmail
+id tvEmpty
+id tvName
+id tvPhone
+layout activity_main
+layout activity_student_detail
+layout item_student
+menu main_menu
+string add_student
+string app_name
+string save
+style Theme.Lab08

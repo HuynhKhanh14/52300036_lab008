@@ -1,0 +1,153 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.receiver"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Cấp quyền nhận Broadcast bảo mật (Yêu cầu nâng cao) -->
+12    <uses-permission android:name="com.example.broadcast.PERMISSION_PRIVATE_BROADCAST" />
+12-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:5:5-90
+12-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:5:22-87
+13
+14    <!-- Cấp quyền gửi Notification trên Android 13+ -->
+15    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+15-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:8:5-77
+15-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:8:22-74
+16
+17    <permission
+17-->[androidx.core:core:1.12.0] C:\Users\win\.gradle\caches\transforms-4\a781c2ef8a852ec7dbcef3883dcb1cee\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+18        android:name="com.example.receiver.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+18-->[androidx.core:core:1.12.0] C:\Users\win\.gradle\caches\transforms-4\a781c2ef8a852ec7dbcef3883dcb1cee\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+19        android:protectionLevel="signature" />
+19-->[androidx.core:core:1.12.0] C:\Users\win\.gradle\caches\transforms-4\a781c2ef8a852ec7dbcef3883dcb1cee\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+20
+21    <uses-permission android:name="com.example.receiver.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+21-->[androidx.core:core:1.12.0] C:\Users\win\.gradle\caches\transforms-4\a781c2ef8a852ec7dbcef3883dcb1cee\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+21-->[androidx.core:core:1.12.0] C:\Users\win\.gradle\caches\transforms-4\a781c2ef8a852ec7dbcef3883dcb1cee\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+22
+23    <application
+23-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:10:5-37:19
+24        android:allowBackup="true"
+24-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:11:9-35
+25        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+25-->[androidx.core:core:1.12.0] C:\Users\win\.gradle\caches\transforms-4\a781c2ef8a852ec7dbcef3883dcb1cee\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+26        android:debuggable="true"
+27        android:extractNativeLibs="false"
+28        android:icon="@drawable/ic_launcher"
+28-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:12:9-45
+29        android:label="Receiver App"
+29-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:13:9-37
+30        android:roundIcon="@drawable/ic_launcher"
+30-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:14:9-50
+31        android:supportsRtl="true"
+31-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:15:9-35
+32        android:testOnly="true"
+33        android:theme="@style/Theme.AppCompat.Light.DarkActionBar" >
+33-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:16:9-67
+34        <activity
+34-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:18:9-25:20
+35            android:name="com.example.receiver.MainActivity"
+35-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:19:13-41
+36            android:exported="true" >
+36-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:20:13-36
+37            <intent-filter>
+37-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:21:13-24:29
+38                <action android:name="android.intent.action.MAIN" />
+38-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:22:17-69
+38-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:22:25-66
+39
+40                <category android:name="android.intent.category.LAUNCHER" />
+40-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:23:17-77
+40-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:23:27-74
+41            </intent-filter>
+42        </activity>
+43
+44        <!-- Đăng ký tĩnh BroadcastReceiver trong Manifest kèm permission bảo vệ -->
+45        <receiver
+45-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:28:9-35:20
+46            android:name="com.example.receiver.MyBroadcastReceiver"
+46-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:29:13-48
+47            android:exported="true"
+47-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:30:13-36
+48            android:permission="com.example.broadcast.PERMISSION_PRIVATE_BROADCAST" >
+48-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:31:13-84
+49            <intent-filter>
+49-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:32:13-34:29
+50                <action android:name="com.example.broadcast.ACTION_MY_MESSAGE" />
+50-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:33:17-82
+50-->C:\Users\win\Downloads\52300036_lab08 (4)\52300036_lab08\Bai2_Broadcast\Receiver\app\src\main\AndroidManifest.xml:33:25-79
+51            </intent-filter>
+52        </receiver>
+53
+54        <provider
+54-->[androidx.emoji2:emoji2:1.2.0] C:\Users\win\.gradle\caches\transforms-4\6982ee9552df0b51128b40045da7ac72\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+55            android:name="androidx.startup.InitializationProvider"
+55-->[androidx.emoji2:emoji2:1.2.0] C:\Users\win\.gradle\caches\transforms-4\6982ee9552df0b51128b40045da7ac72\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+56            android:authorities="com.example.receiver.androidx-startup"
+56-->[androidx.emoji2:emoji2:1.2.0] C:\Users\win\.gradle\caches\transforms-4\6982ee9552df0b51128b40045da7ac72\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+57            android:exported="false" >
+57-->[androidx.emoji2:emoji2:1.2.0] C:\Users\win\.gradle\caches\transforms-4\6982ee9552df0b51128b40045da7ac72\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+58            <meta-data
+58-->[androidx.emoji2:emoji2:1.2.0] C:\Users\win\.gradle\caches\transforms-4\6982ee9552df0b51128b40045da7ac72\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+59                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+59-->[androidx.emoji2:emoji2:1.2.0] C:\Users\win\.gradle\caches\transforms-4\6982ee9552df0b51128b40045da7ac72\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+60                android:value="androidx.startup" />
+60-->[androidx.emoji2:emoji2:1.2.0] C:\Users\win\.gradle\caches\transforms-4\6982ee9552df0b51128b40045da7ac72\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+61            <meta-data
+61-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\win\.gradle\caches\transforms-4\892092e391c3659c812ba3851aa39bc4\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+62                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+62-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\win\.gradle\caches\transforms-4\892092e391c3659c812ba3851aa39bc4\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+63                android:value="androidx.startup" />
+63-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\win\.gradle\caches\transforms-4\892092e391c3659c812ba3851aa39bc4\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+64            <meta-data
+64-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\win\.gradle\caches\transforms-4\28a8d0b0a41450d84970952d8b60143a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+65                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+65-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\win\.gradle\caches\transforms-4\28a8d0b0a41450d84970952d8b60143a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+66                android:value="androidx.startup" />
+66-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\win\.gradle\caches\transforms-4\28a8d0b0a41450d84970952d8b60143a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+67        </provider>
+68
+69        <receiver
+69-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\win\.gradle\caches\transforms-4\28a8d0b0a41450d84970952d8b60143a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+70            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+70-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\win\.gradle\caches\transforms-4\28a8d0b0a41450d84970952d8b60143a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+71            android:directBootAware="false"
+71-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\win\.gradle\caches\transforms-4\28a8d0b0a41450d84970952d8b60143a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+72            android:enabled="true"
+72-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\win\.gradle\caches\transforms-4\28a8d0b0a41450d84970952d8b60143a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+73            android:exported="true"
+73-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\win\.gradle\caches\transforms-4\28a8d0b0a41450d84970952d8b60143a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+74            android:permission="android.permission.DUMP" >
+74-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\win\.gradle\caches\transforms-4\28a8d0b0a41450d84970952d8b60143a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+75            <intent-filter>
+75-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\win\.gradle\caches\transforms-4\28a8d0b0a41450d84970952d8b60143a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+76                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+76-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\win\.gradle\caches\transforms-4\28a8d0b0a41450d84970952d8b60143a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+76-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\win\.gradle\caches\transforms-4\28a8d0b0a41450d84970952d8b60143a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+77            </intent-filter>
+78            <intent-filter>
+78-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\win\.gradle\caches\transforms-4\28a8d0b0a41450d84970952d8b60143a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+79                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+79-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\win\.gradle\caches\transforms-4\28a8d0b0a41450d84970952d8b60143a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+79-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\win\.gradle\caches\transforms-4\28a8d0b0a41450d84970952d8b60143a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+80            </intent-filter>
+81            <intent-filter>
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\win\.gradle\caches\transforms-4\28a8d0b0a41450d84970952d8b60143a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+82                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\win\.gradle\caches\transforms-4\28a8d0b0a41450d84970952d8b60143a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\win\.gradle\caches\transforms-4\28a8d0b0a41450d84970952d8b60143a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+83            </intent-filter>
+84            <intent-filter>
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\win\.gradle\caches\transforms-4\28a8d0b0a41450d84970952d8b60143a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+85                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\win\.gradle\caches\transforms-4\28a8d0b0a41450d84970952d8b60143a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\win\.gradle\caches\transforms-4\28a8d0b0a41450d84970952d8b60143a\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+86            </intent-filter>
+87        </receiver>
+88    </application>
+89
+90</manifest>
